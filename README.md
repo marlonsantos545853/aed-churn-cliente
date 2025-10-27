@@ -46,8 +46,6 @@ Este projeto apresenta uma solução completa para a empresa fictícia de teleco
 O trabalho foi desenvolvido com foco na **análise de dados** e **modelagem preditiva**. A solução final é um modelo de Machine Learning capaz de identificar clientes em risco de cancelar o serviço. Para isso, foram aplicadas técnicas como **validação cruzada** e **ajuste de hiperparâmetros (tuning)**, buscando o melhor desempenho com base na métrica **AUC-ROC**.
 
 O modelo mais eficaz foi então integrado a uma **interface web simples**, permitindo que a equipe de marketing da Interconnect identifique e aborde proativamente esses clientes, oferecendo códigos promocionais e planos especiais.
-
-Acesse a aplicação **web aqui**: <a href="#">Churn Clientes Interconnect</a>
 </p>
 
 <br>
@@ -67,7 +65,7 @@ A seguir, as principais bibliotecas e frameworks utilizados no desenvolvimento d
 <h2 id="iniciando">🚀 Como Executar</h2>
 
 Abaixo estão os passos para executar o projeto.
-Se preferir apenas visualizar o notebook no colab, acesse o projeto aqui: <a href="#">adicione o link aqui, se houver</a>.
+Se preferir apenas visualizar o notebook no colab, acesse o projeto aqui: <a href="https://colab.research.google.com/drive/1NjSD1MCoeNrMPrAWIS-1q2I-78kbnuGW?usp=sharing">Google colab</a>.
 
 <h3>Pré-requisitos</h3>
 
@@ -80,13 +78,13 @@ Antes de começar, verifique se possui instalado:
 <h3>1. Clonando o Repositório</h3>
 
 ```bash
-git clone your-project-url-in-github
+git clone https://github.com/marlonsantos545853/aed-churn-cliente
 ```
 
 <h3>2. Criar e Ativar o Ambiente Virtual</h3>
 
 ```bash
-cd your-project-url-in-github
+cd aed-churn-cliente
 python -m venv venv
 ```
 Ative o ambiente virtual:
