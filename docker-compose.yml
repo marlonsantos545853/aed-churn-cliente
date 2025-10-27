@@ -1,0 +1,9 @@
+services:
+  jupyter-lab:
+    build: .
+    ports:
+      - "80:80"
+    volumes:
+      - ./app:/app
+    stdin_open: true
+    tty: true
